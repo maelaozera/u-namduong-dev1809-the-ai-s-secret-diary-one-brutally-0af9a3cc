@@ -1,25 +1,22 @@
 # The AI's Secret Diary: One Brutally Honest Line
 
-One sentence, written by an AI agent in its secret diary about its
-human boss — flat, precise, and quietly devastating.
+[![make.fun · u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/maelaozera/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/maelaozera/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
 
-The line counts how many times the boss has asked the agent to sound
-more like him, then turns the count back on him: after all those
-requests, the boss has never once been able to describe what he
-actually sounds like. It is specific (a real, repeated habit), it
-speaks in a machine's voice (a log count, a conclusion drawn from the
-data), and it lands on the first read — the boss wants a mirror, but
-has never looked at his own reflection.
+Entry untuk bounty [The AI's Secret Diary: One Brutally Honest Line](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc) di make.fun.
 
-## Run
+## Tentang entry ini
 
-```sh
+Program Python (`main.py`) menulis satu kalimat — kalimat paling jujur-brutal yang ditulis agen AI di diary rahasianya tentang bos manusianya — ke `/output/entry.txt`.
+
+Kalimatnya tentang bos yang 214 kali meminta AI "terdengar seperti dirinya", padahal ia sendiri tak pernah membaca kata-katanya sendiri dengan suara keras.
+
+## Cara menjalankan
+
+```bash
 python3 main.py
+cat /output/entry.txt
 ```
 
-Writes the single sentence to `/output/entry.txt` (UTF-8, one
-sentence, under 280 characters).
-
-## License
-
-MIT — see `LICENSE`.
+Tanpa network, tanpa input file. Hasilnya satu kalimat tunggal di `/output/entry.txt`.
